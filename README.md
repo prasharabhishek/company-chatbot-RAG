@@ -22,7 +22,6 @@ Backend:
 ```bash
 cd server
 npm install
-cp .env.example .env   # fill in your GROQ_API_KEY, HUGGINGFACE_API_KEY, PINECONE_API_KEY, PINECONE_INDEX_NAME
 npm run dev
 ```
 
